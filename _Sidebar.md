@@ -1,5 +1,13 @@
-## 프로젝트개요
+## 프로젝트 소개
 
-- [주요기능](주요기능)
-- [스토리 보드](https://docs.google.com/presentation/d/1phlxh_DmViuGn6KU2vfEXdJQusBoCTFTdccMTwiHvnk/edit?usp=sharing)
-- [요구사항 명세서](https://docs.google.com/spreadsheets/d/1p6aLQsa_p3D4gcqh-mmbh5rlhAwSVBeZdWk3bCu8vR0/edit?usp=sharing)
+- [프로젝트 개요](프로젝트 개요)
+- [사용된 기술](사용된 기술)
+
+## 주요 기능
+
+- [일기작성기능](일기작성기능)
+- [채팅 기능](채팅 기)
+- [감정 분석](감정 분)
+- [노래 추천](노래 추)
+- [알람 기능](알람 기)
+- [포켓 가든](포켓 가든)
