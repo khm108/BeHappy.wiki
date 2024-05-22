@@ -1,4 +1,4 @@
-## 프로젝트개
+## 프로젝트개요
 
 - [주요기능](주요기능)
 - [스토리 보드](https://docs.google.com/presentation/d/1phlxh_DmViuGn6KU2vfEXdJQusBoCTFTdccMTwiHvnk/edit?usp=sharing)
